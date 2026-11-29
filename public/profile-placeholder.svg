@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <!-- 더미 프로필 사진: 회색 배경에 사람 실루엣 -->
+  <rect width="160" height="160" fill="#d4d4d8"/>
+  <circle cx="80" cy="62" r="28" fill="#a1a1aa"/>
+  <ellipse cx="80" cy="140" rx="50" ry="36" fill="#a1a1aa"/>
+</svg>

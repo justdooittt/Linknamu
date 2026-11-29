@@ -2,22 +2,25 @@
 @tailwind components;
 @tailwind utilities;
 
+/* 배경은 순백 대신 아주 옅은 회색으로 두어 흰 카드가 은은하게 떠 보이게 합니다 */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #fafafa;
+  --foreground: #18181b;
 }
 
+/* 기기 설정이 다크모드면 자동으로 어두운 색을 씁니다 */
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #09090b;
+    --foreground: #fafafa;
   }
 }
 
 body {
   color: var(--foreground);
   background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  /* layout.tsx에서 불러온 Geist 폰트를 실제로 적용합니다 (기존 Arial 대신) */
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
 }
 
 @layer utilities {

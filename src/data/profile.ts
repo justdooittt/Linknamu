@@ -9,10 +9,10 @@ export type LinkItem = {
 };
 
 export const profile = {
-  name: "홍길동",
-  bio: "한 줄 소개를 여기에 적어 주세요",
-  // public 폴더 기준 경로입니다. 실제 사진은 public/에 넣고 경로만 바꾸면 됩니다.
-  imageUrl: "/profile-placeholder.svg",
+  name: "이준호",
+  bio: "늦었지만 지금이라도 시작하는 AI 초심자",
+  // public 폴더 기준 경로입니다. public/profile.jpg 파일을 가리킵니다.
+  imageUrl: "/profile.jpg",
 };
 
 export const links: LinkItem[] = [
